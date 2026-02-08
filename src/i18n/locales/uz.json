@@ -1,0 +1,55 @@
+{
+  "nav": {
+    "home": "Bosh sahifa",
+    "features": "Imkoniyatlar",
+    "contact": "Aloqa",
+    "login": "Kirish"
+  },
+  "hero": {
+    "badge": "🚀Keyingi bosqichdagi ta'lim",
+    "title": "Kodlashni o‘rganishni boshlang",
+    "description": "React, Vite va zamonaviy texnologiyalar yordamida haqiqiy loyihalar yarating. Minglab talabalar va murabbiylarga qo‘shiling.",
+    "button": "Kurslarni ko‘rish"
+  },
+  "stats": {
+    "students": "Talabalar",
+    "projects": "Loyihalar",
+    "rating": "Reyting"
+  },
+  "skills": {
+    "title": "Haqiqiy Hayot Uchun Ko‘nikmalar",
+    "subtitle": "Bizning o‘quv dasturimiz real tajribaga asoslangan. Amaliy loyihalar yarating, faqat nazariya emas."
+  },
+  "cards": {
+    "multiLanguage": {
+      "title": "Ko‘p tilli veb-sayt",
+      "description": "Zamonaviy va tez ishlovchi ko‘p tilli saytlar yarating.",
+      "button": "Batafsil"
+    },
+    "contactForm": {
+      "title": "Real Aloqa Formasi",
+      "description": "Email va backend bilan ishlaydigan haqiqiy formalar.",
+      "button": "Batafsil"
+    },
+    "bestPractices": {
+      "title": "Zamonaviy Eng Yaxshi Amaliyotlar",
+      "description": "Sanoat standartlariga mos yozilgan kod.",
+      "button": "Batafsil"
+    },
+    "learnMore": "Batafsil"
+  },
+  "form": {
+    "title": "Boshlashga Tayyormisiz?",
+    "subtitle": "Xabar qoldiring va 24 soat ichida javob oling.",
+    "name": "Ismingiz",
+    "email": "Email manzilingiz",
+    "message": "Xabaringiz",
+    "button": "Xabar yuborish",
+    "badge": "Bog‘lanish"
+  },
+  "footer": {
+    "rights": "Barcha huquqlar himoyalangan",
+    "privacy": "Maxfiylik siyosati",
+    "terms": "Foydalanish shartlari"
+  }
+}

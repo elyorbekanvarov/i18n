@@ -1,0 +1,55 @@
+{
+  "nav": {
+    "home": "Home",
+    "features": "Features",
+    "contact": "Contact",
+    "login": "Login"
+  },
+  "hero": {
+    "badge": "🚀 Start Your Coding Journey Today",
+    "title": "Start Learning to Code",
+    "description": "Build real projects with React, Vite, and modern technologies. Join thousands of students and mentors.",
+    "button": "View Courses"
+  },
+  "stats": {
+    "students": "Students",
+    "projects": "Projects",
+    "rating": "Rating"
+  },
+  "skills": {
+    "title": "Real-World Skills",
+    "subtitle": "Our curriculum focuses on hands-on experience. Build real projects, not just theory."
+  },
+  "cards": {
+    "multiLanguage": {
+      "title": "Multi-Language Website",
+      "description": "Build modern and fast multi-language websites.",
+      "button": "Learn More"
+    },
+    "contactForm": {
+      "title": "Real Contact Form",
+      "description": "Working forms with email and backend logic.",
+      "button": "Learn More"
+    },
+    "bestPractices": {
+      "title": "Modern Best Practices",
+      "description": "Clean code following industry standards.",
+      "button": "Learn More"
+    },
+    "learnMore": "Learn more"
+  },
+  "form": {
+    "title": "Ready to Start?",
+    "subtitle": "Leave a message and get a response within 24 hours.",
+    "name": "Your Name",
+    "email": "Your Email",
+    "message": "Your Message",
+    "button": "Send Message",
+    "badge": "Get In Touch"
+  },
+  "footer": {
+    "rights": "All rights reserved",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  }
+}
