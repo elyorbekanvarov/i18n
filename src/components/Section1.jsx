@@ -23,7 +23,12 @@ function Section1() {
               <FaArrowRight />
             </button>
             <button>
-              <img src="/images/contact-us.png" alt="icon" width={16} height={16} />
+              <img
+                src="/images/contact-us.png"
+                alt="icon"
+                width={16}
+                height={16}
+              />
               {t("nav.contact")}
             </button>
           </div>
@@ -45,8 +50,24 @@ function Section1() {
         </div>
 
         <div className="section1-img">
-          <img src="/images/section1-img.jpg" alt="img" width={644} height={362.25}/>
+          <img
+            src="/images/section1-img.jpg"
+            alt="img"
+            width={644}
+            height={362.25}
+          />
         </div>
+      </div>
+      <div className="section1-react">
+        <img
+          src="/images/section1-react.png"
+          alt="icon"
+          width={102.45}
+          height={58}
+        />
+      </div>
+      <div className="section1-i18n">
+        <img src="/images/i18n.png" alt="icon" width={92.47} height={58} />
       </div>
     </section>
   );
