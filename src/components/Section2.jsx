@@ -14,7 +14,9 @@ function Section2() {
 
         <div className="real-world">
           <h1>{t("skills.title")}</h1>
-          <div></div>
+          <div>
+            <h2>Modern Developers</h2>
+          </div>
         </div>
 
         <p id="p">{t("skills.subtitle")}</p>

@@ -95,9 +95,12 @@ body {
 }
 .section1-bgc {
   background: linear-gradient(102.56deg, #6467f2 0%, #b447eb 100%);
-  width: 538.64px;
-  height: 120px;
+  width: 558.64px;
+  height: 150px;
   margin-top: 24px;
+  h1 {
+    font-size: 60px;
+  }
 }
 .section1-title {
   .p {
@@ -196,6 +199,7 @@ body {
 .real-world {
   display: flex;
   align-items: center;
+  gap: 5px;
   justify-content: center;
   margin-top: 18px;
   h1 {
@@ -204,6 +208,11 @@ body {
     font-style: Bold;
     font-size: 36px;
     color: #030711;
+  }
+  h2 {
+    text-align: center;
+    font-size: 30px;
+    width: 333px;
   }
   div {
     background: linear-gradient(96.17deg, #6467f2 0%, #b447eb 100%);
@@ -285,10 +294,14 @@ body {
     font-size: 36px;
     color: #030711;
   }
+  h3 {
+    font-size: 36px;
+    text-align: center;
+  }
   div {
     background: linear-gradient(101.77deg, #6467f2 0%, #b447eb 100%);
     width: 172.81px;
-    height: 36px;
+    height: 40px;
   }
 }
 #have {
@@ -380,4 +393,171 @@ body {
   display: flex;
   align-items: center;
   gap: 16px;
+}
+.section1-img {
+  box-shadow: 0px 8px 30px -8px #0307111a;
+  border-radius: 16px;
+  overflow: hidden;
+  animation: floatImage 4s ease-in-out infinite;
+}
+
+@keyframes floatImage {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+.error {
+  color: #ef4444;
+  font-size: 13px;
+  margin-top: -20px;
+  margin-bottom: 15px;
+  display: block;
+}
+
+.section3-form input,
+.section3-form textarea {
+  transition: 0.3s ease;
+}
+
+.section3-form input:focus,
+.section3-form textarea:focus {
+  border-color: #6467f2;
+  box-shadow: 0 0 0 3px rgba(100, 103, 242, 0.15);
+}
+@media (max-width: 1200px) {
+  .section1 {
+    padding: 200px 20px;
+  }
+
+  .section1-wrapper {
+    gap: 40px;
+  }
+
+  .section1-bgc {
+    width: 100%;
+  }
+
+  .section1-title .p {
+    width: 100%;
+  }
+
+  .section2-cards {
+    justify-content: center;
+  }
+}
+@media (max-width: 992px) {
+
+  .section1-wrapper {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .section1-img img {
+    width: 100%;
+    height: auto;
+  }
+
+  .results {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+  }
+
+  .section2-card {
+    width: 100%;
+    max-width: 500px;
+  }
+
+  .section3-form {
+    width: 100%;
+  }
+
+  .section3-form textarea {
+    width: 100%;
+  }
+
+  .footer-wrapper {
+    flex-direction: column;
+    gap: 30px;
+    text-align: center;
+  }
+}
+@media (max-width: 768px) {
+
+  .section1 {
+    padding: 120px 20px;
+  }
+
+  .section1-bgc {
+    height: 100px;
+  }
+
+  .section1-btns {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .section1-btns button {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .results {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .real-world h1 {
+    font-size: 28px;
+  }
+
+  .ready h2 {
+    font-size: 28px;
+  }
+
+  .ready h3 {
+    font-size: 24px;
+  }
+
+  #p,
+  #have {
+    font-size: 16px;
+    padding: 0 10px;
+  }
+}
+@media (max-width: 480px) {
+
+  .section1 {
+    padding: 100px 15px;
+  }
+
+  .section1-bgc {
+    height: 80px;
+  }
+
+  .section2 {
+    padding: 60px 15px;
+  }
+
+  .section2-card {
+    padding: 20px;
+  }
+
+  .section3-form {
+    padding: 25px 20px;
+  }
+
+  .navbar {
+    padding: 10px 15px;
+  }
+
+  .ul {
+    display: none;
+  }
 }

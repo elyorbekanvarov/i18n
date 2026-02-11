@@ -1,6 +1,7 @@
 import React from "react";
 import { FaArrowRight } from "react-icons/fa";
 import { useTranslation } from "react-i18next";
+import { motion } from "framer-motion";
 
 function Section1() {
   const { t } = useTranslation();
@@ -8,12 +9,19 @@ function Section1() {
   return (
     <section className="section1">
       <div className="container section1-wrapper">
-        <div className="section1-title">
+        <motion.div
+          className="section1-title"
+          initial={{ opacity: 0, y: 60 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8 }}
+        >
           <div className="start">
             <p>{t("hero.badge")}</p>
           </div>
 
-          <div className="section1-bgc"></div>
+          <div className="section1-bgc">
+            <h1>Learn Modern Web Development</h1>
+          </div>
 
           <p className="p">{t("hero.description")}</p>
 
@@ -23,12 +31,7 @@ function Section1() {
               <FaArrowRight />
             </button>
             <button>
-              <img
-                src="/images/contact-us.png"
-                alt="icon"
-                width={16}
-                height={16}
-              />
+              <img src="/images/contact-us.png" alt="icon" width={16} />
               {t("nav.contact")}
             </button>
           </div>
@@ -47,16 +50,16 @@ function Section1() {
               <p>{t("stats.rating")}</p>
             </div>
           </div>
-        </div>
+        </motion.div>
 
-        <div className="section1-img">
-          <img
-            src="/images/section1-img.jpg"
-            alt="img"
-            width={644}
-            height={362.25}
-          />
-        </div>
+        <motion.div
+          className="section1-img"
+          initial={{ opacity: 0, x: 80 }}
+          animate={{ opacity: 1, x: 0 }}
+          transition={{ duration: 1 }}
+        >
+          <img src="/images/section1-img.jpg" alt="img" width={644} />
+        </motion.div>
       </div>
       <div className="section1-react">
         <img
